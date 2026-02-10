@@ -8,7 +8,8 @@ function Exercicio1() {
 
     }
 
-  return (
+  return ( 
+    
     <div style={{padding:'20px', border:'1px solid #ccc'}}>
         <h2>Controle de Entregas</h2>
        <p id="status-entrega">Aguardando Entrega ...</p>

@@ -36,3 +36,5 @@ style={{
 </div>
   )
 }
+
+export default Exercicio10
